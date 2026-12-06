@@ -117,7 +117,7 @@ This kind of two-level thinking about model structure is fundamental to control 
 
 We relied on a mix of theory, experience, and careful testing, which is roughly the state of the art of this kind of biological modeling. There are mathematical cases where we can (by hand or by computer) efficiently and provably determine whether a given structure is robust. If correct and applicable, these determinations are as constraining as, say, an understanding of gravity in determining whether or not a bird can fly. The set of all possible systems might take until the end of the universe to search, but the set of systems that can be implemented in reality might be searchable in an afternoon. So the work of theory is to define the set of systems we should search. Because the true set of tissue-homeostatic systems is so complex, there is much more work to be done here.
 
-# Thesis, Caltech, 2022
+# My thesis, Caltech, 2022
 
 Robust control theory was developed in the late twentieth century as a mathematical framework to enable the principled incorporation of uncertainty into engineering design in applications like aerospace. However, engineered technologies that interface with living systems in applications like medicine and ecology must accommodate uncertainties and unmodeled dynamics far beyond what robust control theory has historically achieved. This thesis develops a robust control foundation for overcoming large-scale uncertainty and designing interfaces with living systems, through formal theory and three case studies: neural control of movement, immune control of viruses, and homeostatic control of neoplasia in the moon jellyfish.
 
