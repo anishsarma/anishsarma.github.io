@@ -21,9 +21,7 @@ This is not just about simplification. The problem with the no-handlebars model 
 
 There are also weaker forms of implementability that are interesting in their own right. We might find that a system is not implementable under resource constraints, or that there are tradeoffs between two favorable properties but no implementable system exists that achieves both, or that the system is implementable, but seems unlikely to be competitive with other implementable systems. These weaker statements require more interpretation but can still be used for both design and discovery.
 
-## Feedback
-
-**Feedback, in space and in life**
+## Feedback, in space and life
 
 The key difference between riding a bike with and without using the handlebars is *feedback*: the continuous process of sensing, deciding, and acting. Feedback is a central topic in control theory.
 
@@ -31,9 +29,7 @@ The canonical feedback control problem in the late twentieth century was spacefl
 
 Even in the late twentieth century, control theorists were aware that this loop of sensing, deciding, and acting was not specific to spaceflight: sensing, deciding, and acting to maintain a trajectory is a description of natural movement as well. Maintaining small variation in some key signal through time, despite large variation in the unknowns, is a description of homeostasis.
 
-## Translation Failure
-
-**Theory for basic science and translation**
+## Theory for basic science and translation
 
 Let’s take an applied problem, like, “What kinds of interventions would reduce rates of cancer in adults with a smoking history?” This leads naturally to several basic science questions. “Why do some people with a smoking history get cancer while others don’t?” leads to “What kinds of processes make people vulnerable to cancer, and how do they vary across people?” leads to “What kinds of mechanisms protect organisms from cancer, and how do they vary across individuals and species?
 
@@ -49,9 +45,7 @@ When we encounter some of the expected difficulties translating the basic to the
 
 Characterization of systems that can or can’t exist is essential for ruling out hypotheses; it is also, less obviously, an accelerating step in experimental design and engineering design. The boundary between the feasible system and the infeasible system is the boundary between one kind of system behavior and another, the boundary where experiments are most interesting. The successful characterization helps you target new tools at the lab bench to modulate your system more dramatically, reveal new behaviors, respond to new contexts. The same tools that allow you to design new experiments at the bench allow you to design new interventions. In this way, when the clinician asks, “What works?” and the experimentalist asks, “How does it work?” and the theorist asks, “What might work?” – they are all asking the same question within a well-structured framework.
 
-## Complex System Failure
-
-**The problem of complex system failure**
+## The problem of complex system failure
 
 Often when we say a system is complex, we are not really naming a property of the system so much as the absence of its complement, simplicity. We might also, implicitly, be naming any of several properties familiar to the control theorist: robustness, instability, autocatalysis, self-replication, spatial localization, decentralization, multiple scales, multiple agents, multiple feedback loops, lossy communication, mutation, evolution, learning, adaptation, and so on. Complexity may be more than the absence of simplicity, but a universal notion of complexity would include many properties and exceptions, while the absence of simplicity can result from adding any single property.
 
@@ -67,9 +61,7 @@ At first glance, this list is too sprawling to have much in common. Yet there ar
 
 Narrowing the scope of the problem expands our scope of treatment approaches beyond what pathways we target (though this is still a key question!) to include when, where, and in what combinations we target those pathways. In order to be successful, these new approaches should lead to specific treatments that target specific pathways. Fortunately, there are commonalities in specifics as well. I think it is reasonable to describe the complex diseases I’ve listed above in three overlapping categories: immune dysfunction, tissue-homeostatic disorders, and multicellular coordination disorders. These are provisional categories – the boundaries between immune and tissue-homeostatic function are porous, and there are roles for immune and tissue-homeostatic function in epilepsy and psychiatric disorders. It seems likely to me that over time, we will have better names for these things.
 
-## Project Roadmap
-
-**Projects past and future, briefly**
+## Projects past and future, briefly
 
 This essay is a living document meant to clarify what control theory means today, in my own work and in the work of the vibrant community that the topic still attracts. For now, this essay is non-technical, though I may incorporate more technical elements in later revisions. A basic technical introduction to implementability in control theory can be found [here](https://anishsarma.github.io/lang/index.html).
 
