@@ -89,7 +89,7 @@ In addition to the theoretical aspects of experimental design, the particulars o
 
 We observe clinical challenges that look too complex for us to model and understand with the math we have. We expand what we know about implementable systems. We use the new mathematical tools to describe general principles in simple systems, to test these principles experimentally, to bound the explosion of complexity and variation that we expect across evolution. We use the new tools to design more robust and higher-performing interventions and test these interventions in optimized and adaptive clinical trials. Sometimes the experiments might guide us back to math. Other times the clinical trials might guide us back to experiments. While the math gives us a map to follow, there are many surprises ahead.
 
-# Proliferation paper odds and ends
+# Proliferation paper: odds and ends
 
 A new [paper](https://www.pnas.org/doi/10.1073/pnas.2605763123) from me, Lea Goentoro, and John Doyle published this week in *Proceedings of the National Academy of the Sciences*. The paper is titled 'Proliferation as a natural strategy to suppress neoplasia.' It’s about *cancer resistance* strategies in jellyfish and math models that could apply in people. On the way to these results, we borrowed and built on the developmental-immune biology concept of *tissue homeostasis* and the control theory concept of *robustness*.
 
