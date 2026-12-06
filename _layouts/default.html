@@ -39,6 +39,18 @@
   #markdown-toc a.active { color:var(--accent); background:var(--accent-bg);
                            border-left-color:var(--accent); font-weight:500; }
 
+  /* Collapsible subsections */
+  #markdown-toc li { position:relative; }
+  #markdown-toc li.has-children > a { padding-right:40px; }
+  #markdown-toc li.has-children.collapsed > ul { display:none; }
+  #markdown-toc li.has-children.collapsed.has-active > a { color:var(--accent); }
+  .toc-expander { position:absolute; top:1px; right:4px; width:32px; height:32px; display:grid; place-items:center;
+                  padding:0; border:0; border-radius:50%; background:transparent; color:var(--muted); cursor:pointer; }
+  .toc-expander:hover { background:#eef1f6; }
+  .toc-expander:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+  .toc-expander svg { width:18px; height:18px; fill:currentColor; transition:transform .15s ease; }
+  #markdown-toc li:not(.collapsed) > .toc-expander svg { transform:rotate(90deg); }
+
   #toc-backdrop { display:none; }
 
   main { margin-left:0; padding:80px 24px 60px; transition:margin-left .2s ease; }
@@ -111,6 +123,33 @@
   // Close the drawer after choosing a link on mobile.
   links.forEach(a => a.addEventListener('click', () => { if (isMobile()) setToc(false); }));
 
+  // Collapsible subsections: any <li> with a nested <ul> starts collapsed and gets an expand button.
+  function setExpanded(li, open) {
+    li.classList.toggle('collapsed', !open);
+    const b = li.querySelector(':scope > .toc-expander');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  document.querySelectorAll('#markdown-toc li').forEach(li => {
+    const sub = li.querySelector(':scope > ul');
+    const link = li.querySelector(':scope > a');
+    if (!sub || !link) return;
+    li.classList.add('has-children', 'collapsed');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'toc-expander';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-label', 'Toggle subsections of ' + link.textContent.trim());
+    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.3 6.3 8 7.7l4.3 4.3L8 16.3l1.4 1.4 5.7-5.7z"/></svg>';
+    btn.addEventListener('click', () => setExpanded(li, li.classList.contains('collapsed')));
+    li.insertBefore(btn, sub);
+  });
+  // If the page loads on a nested heading (URL hash), open the branches that contain it.
+  if (location.hash) {
+    const target = links.find(a => a.hash === location.hash);
+    let p = target && target.closest('li') && target.closest('li').parentElement.closest('li');
+    while (p) { setExpanded(p, true); p = p.parentElement.closest('li'); }
+  }
+
   function setActive() {
     if (!pairs.length) return;
     let cur = pairs[0];
@@ -122,6 +161,10 @@
       p.a.classList.toggle('active', on);
       if (on) p.a.setAttribute('aria-current', 'true'); else p.a.removeAttribute('aria-current');
     });
+    // Tint collapsed parents that contain the active heading so the user can tell where they are.
+    document.querySelectorAll('#markdown-toc li.has-active').forEach(li => li.classList.remove('has-active'));
+    let anc = cur.a.closest('li') && cur.a.closest('li').parentElement.closest('li');
+    while (anc) { anc.classList.add('has-active'); anc = anc.parentElement.closest('li'); }
   }
   window.addEventListener('scroll', setActive, { passive: true });
   setActive();
