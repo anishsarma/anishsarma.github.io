@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Research Notebook
+title: Research notebook
 ---
 * TOC
 {:toc}
