@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Notebook
+title: Research Notebook
 ---
 
 * TOC
