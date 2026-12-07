@@ -7,13 +7,13 @@ title: Anish A. Sarma
 
 # About
 
-**New:** Our [moon jelly paper](https://anishsarma.github.io/nb.html#proliferation-paper-odds-and-ends) appears in [PNAS](https://www.pnas.org/doi/10.1073/pnas.2605763123)! Caltech general audience summary [here](https://www.caltech.edu/about/news/jellyfish-enable-surprising-new-findings-about-cancer).
+**New:** Our [moon jelly paper](https://anishsarma.github.io/index.html#proliferation-paper-odds-and-ends) appears in [PNAS](https://www.pnas.org/doi/10.1073/pnas.2605763123)! Caltech general audience summary [here](https://www.caltech.edu/about/news/jellyfish-enable-surprising-new-findings-about-cancer).
 
-I am a pediatrics resident and [control theorist](https://anishsarma.github.io/nb.html#control-theory-and-the-life-sciences). Outside of clinical training, I work on math foundations for **multiscale modeling, learning, and control**; and experimental and engineering applications in the life sciences, with a particular interest in **pediatric immune development**. I am also interested in connections to ecology, infrastructure, and climate.
+I am a pediatrics resident and [control theorist](https://anishsarma.github.io/index.html#control-theory-and-the-life-sciences). Outside of clinical training, I work on math foundations for **multiscale modeling, learning, and control**; and experimental and engineering applications in the life sciences, with a particular interest in **pediatric immune development**. I am also interested in connections to ecology, infrastructure, and climate.
 
 **Contact:** \[first name\] dot \[last name\] at \[hospital\] dot \[university\] dot edu.
 
-A few representative publications are provided [below](https://anishsarma.github.io/nb.html#selected-publications), with a full list [here](https://anishsarma.github.io/publications.html) or at [Google Scholar](https://scholar.google.com/citations?user=A_3hMbEAAAAJ&hl=en).
+A few representative publications are provided [below](https://anishsarma.github.io/index.html#selected-publications), with a full list [here](https://anishsarma.github.io/publications.html) or at [Google Scholar](https://scholar.google.com/citations?user=A_3hMbEAAAAJ&hl=en).
 
 # Selected publications
 
