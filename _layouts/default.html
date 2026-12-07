@@ -26,7 +26,7 @@
   #toc-toggle svg { width:24px; height:24px; fill:currentColor; }
 
   /* Sidebar: slides in/out. Hidden = off-screen and not focusable.
-     Holds the page's TOC (moved in by JS) followed by the permanent site links. */
+     Holds the permanent site links, followed by the page's TOC (moved in by JS). */
   #sidebar { position:fixed; top:var(--header-h); left:0; bottom:0; width:var(--toc-w);
              padding:20px 12px 20px 20px; overflow-y:auto; z-index:20;
              transform:translateX(-100%); visibility:hidden;
@@ -42,9 +42,8 @@
                       border-left-color:var(--accent); font-weight:500; }
   #sidebar a.current { font-weight:700; }
 
-  /* Permanent links, separated from the TOC by an accent line (no line if the page has no TOC). */
-  #site-nav { margin-top:21px; padding-top:7px; border-top:1.5px solid var(--accent); }
-  #sidebar > #site-nav:first-child { margin-top:0; padding-top:0; border-top:0; }
+  /* Page TOC sits below the site links, separated by an accent line (no line if there are no site links). */
+  #site-nav + #markdown-toc { margin-top:21px; padding-top:7px; border-top:1.5px solid var(--accent); }
 
   /* Collapsible TOC subsections */
   #markdown-toc li { position:relative; }
@@ -117,9 +116,9 @@
   const sidebar = document.getElementById('sidebar');
   const isMobile = () => window.matchMedia('(max-width: 900px)').matches;
 
-  // Move the generated TOC (it lives inside the page content) into the sidebar, above the site links.
+  // Move the generated TOC (it lives inside the page content) into the sidebar, below the site links.
   const tocEl = document.getElementById('markdown-toc');
-  if (tocEl) sidebar.prepend(tocEl);
+  if (tocEl) sidebar.append(tocEl);
 
   // Mark the site link for the current page.
   document.querySelectorAll('#site-nav a').forEach(a => {
