@@ -1,0 +1,7 @@
+# Save as _data/nav.yml. Edit these to match your site.
+- title: Home
+  url: /
+- title: Research notes
+  url: /nb.html/
+- title: Publications
+  url: /publications.html/
