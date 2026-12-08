@@ -15,11 +15,11 @@ title: Anish A. Sarma
         <!-- <div style='float:left'> &nbsp | &nbsp</div> -->
         <div class='toggler' id ='togglejournal' style='font-weight:normal;cursor:pointer;float:left' onclick='toggleExtrasShow("journallist","togglejournal")'><!--Journal Papers--></div>
         <div style='float:left'></div>
-        <div class='toggler' id ='toggletheory' style='font-weight:normal;cursor:pointer;float:left' onclick='toggleExtrasShow("theorylist","toggletheory")'><!--Control <span style='color:#DC267F'>&#9679</span>--></div>
+        <div class='toggler' id ='toggletheory' style='font-weight:normal;cursor:pointer;float:left' onclick='toggleExtrasShow("theorylist","toggletheory")'><!--Control <span style='color:#DC267F'></span>--></div>
         <div style='float:left'></div>
-        <div class='toggler' id ='toggleneuro' style='font-weight:normal;cursor:pointer;float:left' onclick='toggleExtrasShow("neurolist","toggleneuro")'><!--Neuro <span style='color:#785EF0'>&#9679</span>--></div>
+        <div class='toggler' id ='toggleneuro' style='font-weight:normal;cursor:pointer;float:left' onclick='toggleExtrasShow("neurolist","toggleneuro")'><!--Neuro <span style='color:#785EF0'></span>--></div>
         <div style='float:left'></div>
-        <div class='toggler' id ='toggleimm' style='font-weight:normal;cursor:pointer;float:left' onclick='toggleExtrasShow("immlist","toggleimm")'><!--Cells+ <span style='color:#FFB000'>&#9679</span>--></div>
+        <div class='toggler' id ='toggleimm' style='font-weight:normal;cursor:pointer;float:left' onclick='toggleExtrasShow("immlist","toggleimm")'><!--Cells+ <span style='color:#FFB000'></span>--></div>
         <div style='float:none'></div>
         <div class = 'shortlist paperlist theorylist immlist journallist'>
         <div class ="papernum">0</div><div class="papertitle"><a href="https://www.pnas.org/doi/10.1073/pnas.2605763123">Proliferation as a natural strategy to suppress neoplasia</a></div>
@@ -27,8 +27,8 @@ title: Anish A. Sarma
             <div class="papervenue">
                 Proceedings of the National Academy of Sciences
             </div>
-            <div class="flagtheory">&#9679</div>
-            <div class="flagimmune">&#9679</div>
+            <div class="flagtheory"></div>
+            <div class="flagimmune"></div>
             <div class="paperyear">2026</div>
             
         </div>       
@@ -38,8 +38,8 @@ title: Anish A. Sarma
             <div class="papervenue">
                 Proceedings of the National Academy of Sciences
             </div>
-            <div class="flagtheory">&#9679</div>
-<!--             <div class="flagneuro">&#9679</div> -->
+            <div class="flagtheory"></div>
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2023</div>
             
@@ -50,7 +50,7 @@ title: Anish A. Sarma
         <div class ="papernum">0</div><div class="papertitle"><a href = 'https://ieeexplore.ieee.org/abstract/document/9993137'>Convex robust performance with structured uncertainties in system level synthesis</a></div>
             <div class="paperauthors"><b>Sarma AA</b> and Doyle JC</div>
             <div class="papervenue">IEEE Conference on Decision and Control</div>
-            <div class="flagtheory">&#9679</div>
+            <div class="flagtheory"></div>
 <!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2022 </div>
@@ -61,8 +61,8 @@ title: Anish A. Sarma
         <div class ="papernum">0</div><div class="papertitle"><a href="https://arxiv.org/abs/2110.05029">Internal feedback in biological control: architectures and examples</a></div>
             <div class="paperauthors"><b>Sarma AA</b>, Li JS, Stenberg J, Card G, Heckscher E, Kasthuri N, Sejnowski T, Doyle JC</div>
             <div class="papervenue">American Control Conference</div>
-            <div class="flagtheory">&#9679</div>
-<!--             <div class="flagneuro">&#9679</div> -->
+            <div class="flagtheory"></div>
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2022 </div>
             
@@ -71,8 +71,8 @@ title: Anish A. Sarma
         <div class ="papernum">0</div><div class="papertitle"><a href="https://arxiv.org/abs/2109.11752">Internal feedback in biological control: diversity, delays, and standard theory</a></div>
             <div class="paperauthors">Stenberg J, Li JS, <b>Sarma AA</b> and Doyle JC</div>
             <div class="papervenue">American Control Conference</div>
-            <div class="flagtheory">&#9679</div>
-<!--             <div class="flagneuro">&#9679</div> -->
+            <div class="flagtheory"></div>
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2022 </div>
         </div>
@@ -80,8 +80,8 @@ title: Anish A. Sarma
         <div class="papertitle"><a href="https://arxiv.org/abs/2103.16812">Descending predictive feedback: from optimal control to the sensorimotor system</a></div>
         <div class="paperauthors">Li JS, <b>Sarma AA</b> and Doyle JC</div>
         <div class="papervenue">Arxiv (Preprint)</div>
-        <div class="flagtheory">&#9679</div>
-        <div class="flagneuro">&#9679</div>
+        <div class="flagtheory"></div>
+        <div class="flagneuro"></div>
         <div class="flagimmune"></div>
         <div class="paperyear">2021 </div>
         </div> -->
@@ -91,7 +91,7 @@ title: Anish A. Sarma
             <div class="papervenue">eLife</div>
             <div class="flagtheory"></div>
 <!--             <div class="flagneuro"></div> -->
-            <div class="flagimmune">&#9679</div>
+            <div class="flagimmune"></div>
             <div class="paperyear">2021</div>
             
         </div>
@@ -103,7 +103,7 @@ title: Anish A. Sarma
             <div class="papervenue">eLife</div>
             <div class="flagtheory"></div>
 <!--             <div class="flagneuro"></div> -->
-            <div class="flagimmune">&#9679</div>
+            <div class="flagimmune"></div>
             <div class="paperyear">2023</div>
             
         </div>     
@@ -111,9 +111,9 @@ title: Anish A. Sarma
             <div class ="papernum">0</div><div class="papertitle"><a href="https://www.biorxiv.org/content/10.1101/2021.04.25.441372v1.full">Immune tradeoffs explain SARS-CoV-2 virulence and transmission variation</a></div>
             <div class="paperauthors"><b>Sarma AA</b>, Sarma A, Csete M, Lee PP, Doyle JC</div>
             <div class="papervenue">Biorxiv (Preprint)</div>
-            <div class="flagtheory">&#9679</div>
+            <div class="flagtheory"></div>
 <!--             <div class="flagneuro"></div> -->
-            <div class="flagimmune">&#9679</div>
+            <div class="flagimmune"></div>
             <div class="paperyear">2021</div>
             
         </div>
@@ -122,7 +122,7 @@ title: Anish A. Sarma
         <div class ="papernum">0</div><div class="papertitle"><a href="https://ieeexplore.ieee.org/abstract/document/9147436">Robust performance guarantees for system level synthesis</a></div>
             <div class="paperauthors">Matni N and <b>Sarma AA</b></div>
             <div class="papervenue">American Control Conference</div>
-            <div class="flagtheory">&#9679</div>
+            <div class="flagtheory"></div>
 <!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2020</div>
@@ -133,7 +133,7 @@ title: Anish A. Sarma
             <div class="paperauthors">Zelmann R, Paulk AC, Basu I, <b>Sarma AA</b>, Yousefi A, Crocker BA, Eskandar EN, Williams Z, Cosgrove GR, Weisholtz DS, Dougherty DD, Truccolo W, Widge AS, Cash SS</div>
             <div class="papervenue">NeuroImage</div>
             <div class="flagtheory"></div>
-<!--             <div class="flagneuro">&#9679</div> -->
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2020</div>
             
@@ -142,7 +142,7 @@ title: Anish A. Sarma
         <div class ="papernum">0</div><div class="papertitle"><a href="https://ieeexplore.ieee.org/abstract/document/8814926">Flexibility and cost-dependence in quantized control</a></div>
             <div class="paperauthors"><b>Sarma AA</b> and Doyle JC</div>
             <div class="papervenue">American Control Conference</div>
-            <div class="flagtheory">&#9679</div>
+            <div class="flagtheory"></div>
 <!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2019</div>
@@ -153,7 +153,7 @@ title: Anish A. Sarma
             <div class="paperauthors">Milekovic T, Bacher D, <b>Sarma AA</b>, Simeral JD, Saab J, Pandarinath C, Yvert B, Sorice BL, Blabe CH, Oakley EM, Tringale KR, Eskandar E, Cash SS, Shenoy KV, Henderson JM, Hochberg LR, Donoghue JP</div>
             <div class="papervenue">J Neurophysiology</div>
             <div class="flagtheory"></div>
-<!--             <div class="flagneuro">&#9679</div> -->
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2019</div>
             
@@ -163,7 +163,7 @@ title: Anish A. Sarma
             <div class="paperauthors">Milekovic T*, <b>Sarma AA*</b>, Bacher D, Simeral JD, Saab J, Pandarinath C, Sorice BL, Blabe CH, Oakley EM, Tringale KR, Eskandar E, Cash SS, Henderson JM, Shenoy KV, Donoghue JP, Hochberg LR</div>
             <div class="papervenue">J Neurophysiology</div>
             <div class="flagtheory"></div>
-<!--             <div class="flagneuro">&#9679</div> -->
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2018</div>
             
@@ -174,7 +174,7 @@ title: Anish A. Sarma
             <div class="paperauthors">Brandman DM, Hosman T, Saab J, Burkhart M, Shanahan B, Ciancibello J, <b>Sarma AA</b>, Milstein DJ, Vargas-Irwin C, Franco B, Kelemen JN, Blabe CH, Murphy BA, Young DR, Willett FR, Pandarinath C, Stavisky SD, Kirsch RF, Walter BL, Ajiboye AB, Cash SS, Eskandar EN, Miller JP, Sweet JA, Shenoy KV, Henderson JM, Jarosiewicz B, Harrison MT, Simeral JD, Hochberg LR</div>
             <div class="papervenue">J Neural Engineering</div>
             <div class="flagtheory"></div>
-<!--             <div class="flagneuro">&#9679</div> -->
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2018</div>
             
@@ -184,7 +184,7 @@ title: Anish A. Sarma
             <div class="paperauthors">Jarosiewicz B, <b>Sarma AA</b>, Saab J, Franco B, Hochberg LR</div>
             <div class="papervenue">J Physiology-Paris</div>
             <div class="flagtheory"></div>
-<!--             <div class="flagneuro">&#9679</div> -->
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2017</div>
             
@@ -194,7 +194,7 @@ title: Anish A. Sarma
             <div class="paperauthors"><b>Sarma AA</b>, Crocker B, Cash SS, Truccolo W</div>
             <div class="papervenue">IEEE EMBS (Conference)</div>
             <div class="flagtheory"></div>
-<!--             <div class="flagneuro">&#9679</div> -->
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2016</div>
             
@@ -203,8 +203,8 @@ title: Anish A. Sarma
         <div class ="papernum">0</div><div class="papertitle"><a href="https://stm.sciencemag.org/content/7/313/313ra179.abstract">Virtual typing by people with tetraplegia using a self-calibrating intracortical brain-computer interface</a></div>
             <div class="paperauthors">Jarosiewicz B, <b>Sarma AA</b>, Bacher D, Masse NY, Simeral JD, Sorice BL, Oakley EM, Blabe CH, Pandarinath C, Gilja V, Cash SS, Eskandar EN, Friehs G, Henderson JM, Shenoy KV, Donoghue JP, Hochberg LR</div>
             <div class="papervenue">Science Translational Medicine</div>
-            <div class="flagtheory">&#9679</div>
-<!--             <div class="flagneuro">&#9679</div> -->
+            <div class="flagtheory"></div>
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2015</div>
             
@@ -214,8 +214,8 @@ title: Anish A. Sarma
         <div class ="papernum">0</div><div class="papertitle"><a href="https://www.nature.com/articles/nm.3953">Clinical translation of a high-performance neural prosthesis</a></div>
             <div class="paperauthors">Gilja V*, Pandarinath C*, Blabe CH, Nuyujukian P, Simeral JD, <b>Sarma AA</b>, Sorice BL, Perge JA, Jarosiewicz B, Hochberg LR, Shenoy KV**, Henderson JM**</div>
             <div class="papervenue">Nature Medicine</div>
-            <div class="flagtheory">&#9679</div>
-<!--             <div class="flagneuro">&#9679</div> -->
+            <div class="flagtheory"></div>
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2015</div>
             
@@ -225,7 +225,7 @@ title: Anish A. Sarma
             <div class="paperauthors">Pandarinath C, Gilja V, Blabe CH, Nuyujukian P, <b>Sarma AA</b>, Sorice BL, Eskandar EN, Hochberg LR, Henderson JM*, Shenoy KV*</div>
             <div class="papervenue">eLife</div>
             <div class="flagtheory"></div>
-<!--             <div class="flagneuro">&#9679</div> -->
+<!--             <div class="flagneuro"></div> -->
             <div class="flagimmune"></div>
             <div class="paperyear">2015</div>
             
