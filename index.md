@@ -5,7 +5,7 @@ title: Anish A. Sarma
 * TOC
 {:toc}
 
-# About
+# Anish A. Sarma
 
 I am a pediatrics resident and [control theorist](https://anishsarma.github.io/nb.html#control-theory-and-the-life-sciences). Outside of clinical training, I work on math foundations for **multiscale modeling, learning, and control**; and experimental and engineering applications in the life sciences, with a particular interest in **pediatric immune development**. I am also interested in connections to ecology, infrastructure, and climate.
 
