@@ -9,8 +9,6 @@ title: Publications
 
     <body onload="toggleExtrasShow('paperlist','togglefull');toggleExtrasShow('paperlist','togglefull');" style="font-size:150%">
         <script src="sort-table.js"></script>
-
-        <h1>Anish A. Sarma: Publications</h1>
         <div class='toggler' id ='togglefull' style='font-weight:bold;cursor:pointer;float:left' onclick='toggleExtrasShow("paperlist","togglefull")'></div>        <div class='toggler' id ='toggleshort' style='font-weight:bold;cursor:pointer;float:left' onclick='toggleExtrasShow("paperlist","toggleshort")'></div>
         <!-- <div style='float:left'> &nbsp | &nbsp</div> -->
         <div class='toggler' id ='togglejournal' style='font-weight:normal;cursor:pointer;float:left' onclick='toggleExtrasShow("journallist","togglejournal")'><!--Journal Papers--></div>
