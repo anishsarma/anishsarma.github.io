@@ -5,6 +5,14 @@ title: Research notes
 * TOC
 {:toc}
 
+# On this page
+
+This page collects informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
+
+*Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple modules, multiple objectives, multiple (diverse) components; decentralization, hierarchy, information structure, delay, uncertainty, robustness.
+
+*Informal:* Mostly accurate, subject to revision.
+
 # Control theory and the life sciences
 
 Control theory is the mathematical study of systems that respond to uncertain and dynamic environments. In engineering, control theory is used to design decision systems in applications like aerospace, electronics, industrial-scale chemical synthesis, and learning-driven technologies like robotics and autonomous vehicles. In the life sciences (biology, medicine, ecology), control theory encompasses a set of emerging techniques for experiments, inferences, and interfaces with natural or extant control systems. Control systems in the life sciences include biochemical processes in a single cell; immune, nervous, and developmental processes in an organism; clinical decision-making processes and treatment protocols; medical devices like pacemakers and ventilators; and stable ecosystems, arguably including the Earth system.
