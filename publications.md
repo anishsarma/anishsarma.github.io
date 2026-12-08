@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Anish A. Sarma
+title: Publications
 ---
 * TOC
 {:toc}
