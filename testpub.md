@@ -5,43 +5,8 @@ title: Anish A. Sarma
 * TOC
 {:toc}
 
-<!DOCTYPE html>
 <html lang="en">
-    <head>
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-X0R6WGHXD1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-X0R6WGHXD1');
-</script>
-        <title>Publications</title>
-        <meta charset="utf-8">
-       <link rel="stylesheet" href="main.css">
-        <style>
-/*           .custom-link {
-    color:#537EEE; 
-    cursor: pointer; /* Cursor style for mouseover effect */
-              position:relative;
-  } */
-  .tooltip {
-    display: none;
-    position: absolute;
-    background-color: #EEEEEE;
-      left:50%
-    padding: 5px;
-    border: 5px;
-          z-index: 999; 
-      border-color: solid gray;
-      border-radius:5px
-      
-  }
-            </style>
-        
-    </head>
     <body onload="toggleExtrasShow('paperlist','togglefull');toggleExtrasShow('paperlist','togglefull');" style="font-size:150%">
         <script src="sort-table.js"></script>
 
