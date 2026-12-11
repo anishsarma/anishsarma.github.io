@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X0R6WGHXD1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-X0R6WGHXD1');
+</script>
+  
 <script>
   // Set initial sidebar state before first paint to avoid a flash: open on desktop, closed on mobile.
   if (window.matchMedia('(min-width: 901px)').matches) document.documentElement.classList.add('toc-open');
