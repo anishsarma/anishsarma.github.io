@@ -184,6 +184,7 @@ However, if you only know $$u(t)$$ for a given time $$t$$,  Because $$G$$ at a g
 <center>
 
 $$\\dot{x} = f(x,t) + g(x,t)u$$  
+\\ \\frac{dx}{dt}= f(x,t) + g(x,t)u\\  
 $$y=h(x)$$  
 Equations 2 and 3
 
