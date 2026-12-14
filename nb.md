@@ -127,7 +127,7 @@ We relied on a mix of theory, experience, and careful testing, which is roughly 
 
 # Multicellular Control
 
-The text below was adapted from my Caltech thesis, completed through the computation and neural systems major option and the control and dynamical systems minor option. Archival text [here](https://thesis.caltech.edu/14967/).
+The text below was adapted from my Caltech thesis. Archival text [here](https://thesis.caltech.edu/14967/).
 
 ## Abstract
 
