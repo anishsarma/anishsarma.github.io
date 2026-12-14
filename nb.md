@@ -12,8 +12,6 @@ This page collects informal notes on research in multiscale modeling, learning, 
 
 *Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
 
-Mostly accurate, subject to revision.
-
 # Control theory and the life sciences
 
 Control theory is the mathematical study of systems that respond to uncertain and dynamic environments. In engineering, control theory is used to design decision systems in applications like aerospace, electronics, industrial-scale chemical synthesis, and learning-driven technologies like robotics and autonomous vehicles. In the life sciences (biology, medicine, ecology), control theory encompasses a set of emerging techniques for experiments, inferences, and interfaces with natural or extant control systems. Control systems in the life sciences include biochemical processes in a single cell; immune, nervous, and developmental processes in an organism; clinical decision-making processes and treatment protocols; medical devices like pacemakers and ventilators; and stable ecosystems, arguably including the Earth system.
@@ -164,11 +162,40 @@ The theoretical work in total identifies and addresses a conceptual and technica
 
 Available [here](https://anishsarma.github.io/lang/) while this tab is under construction.
 
-Test:
-
 Control theorists describe interconnected systems using a diagrammatic language of blocks and arrows. While control-theoretic block diagrams are rarely ambiguous within the established conventions of the field, they encompass subtleties that might differ from cosmetically similar diagrammatic languages used in other fields. This is a brief introduction to the diagrammatic language of control theory, emphasizing **blocks**, **implementation**, **uncertainty**, and **delay**.
 
-In general, a block in a control diagram describes a *transfer function*. The transfer function $$G$$ between an input and an output is an operation on $$x$$, a vector-valued signal through time, that produces $$y$$, a vector-valued signal through time.
+In general, a block in a control diagram describes a *transfer function*, which represents a system $$S$$. The transfer function $$G$$ between an input and an output is an operation on $$u$$, a vector-valued signal through time, that produces $$y$$, a vector-valued signal through time.
+
+\[Figure 1: A transfer function from to  $$u$$ to  $$y$$.\]
+
+We can write this mathematically as:
+
+$$y=G(u)$$  
+Equation 1
+
+Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past.
+
+Because $$G$$ at a given instant can depend on past values of both $$u$$ and $$y$$, we often describe the *internal states* of the system $$S$$ as a dynamical system with a differential equation with respect to time $$t$$. We write $$\\dot{x} = \\frac{dx}{dt}$$.
+
+$$\\dot{x} = f(x,t) + g(x,t)u$$  
+$$y=h(x)$$  
+Equations 2 and 3
+
+We have now assigned to the simple block in Figure 1 two meanings, expressed as Equation 1 and Equations 2 and 3. These meanings are compatible, but not equivalent. Equation 1 expresses the *input-output* behavior of the system, while Equations 2 and 3 give us one *realization* of the input-output behavior. A given realization corresponds to exactly one input-output, but a given input-output can have infinitely many realizations. We make a further distinction between realization and *implementation*, which is the distinction between a differential equation model of a system and a description of the actual physical system that the differential equation model describes \[1\].
+
+For example, the elementary mathematical operation of addition in Equations 2 and 3 might be implemented as the flows of water in and out of a tank. It might be suitable for some problems to treat addition and subtraction of water as positively and negatively signed values of the same term $$u$$. To build the system, or to diagnose problems in the system, it might be necessary to treat addition and subtraction separately. This distinction between realization and implementation is nonstandard even in control theory, and somewhat provisional.
+
+Input-output descriptions are a framework for organizing facts that we already know and highlighting facts that we do not know; they are not models or hypotheses in the typical scientific sense, nor designs in the typical engineering sense. However, in the particular capacity to characterize *all possible* models, hypotheses, and designs that result from given assumptions and data, input-output descriptions far exceed implementational descriptions, and facilitate the (intuitive or systematic) generation of testable implementational descriptions. It is often useful to characterize one part of a larger system in implementational detail while subsuming other parts of the system into input-output relationships.
+
+Four special types of blocks merit particular attention. One is a *controller*. Controllers are transfer functions, with at least one corresponding implementation, that are designed by the scientist or engineer to test a hypothesis or achieve an engineering goal. Controllers are contrasted with *plants*, blocks that represent extant transfer functions in the natural or technological world. The distinction between controller and plant, between what is designed and what is extant, is somewhat arbitrary, depending on the question being asked. A third special type of block that can be interconnected with other blocks is a *delay* block. While these look the same as any other block, they simply pass a signal forward untransformed after a time delay. Lastly, a special type of block that can be interconnected with other blocks is an *uncertainty* block. Rather than representing specific transfer functions, uncertainty blocks represent *bounded sets* of functions; a block diagram with an uncertainty block in it (often expressed as a $$\\Delta$$) should be understood to represent several possible functions, rather than just one. This uncertainty-based approach is important when we want to understand whether a model of a system is any good: if our decisions or conclusions about the system are narrowly dependent on the particular parametric assumptions of a single model, we call the model (or system) *fragile*. If our decisions or conclusions do not depend on particular parametric assumptions, we call the model (or system) *robust*. In general, even systems that are robust to some assumptions are fragile to others.
+
+A diagrammatic style that includes uncertainty and delays, spanning input-output and implementation, is a central concern of my recent work, both technically and conceptually. Diagrammatic descriptions are more than cartoons; they are arguments, associated with particular mathematical structures.
+
+\[Figure 2: Special blocks in a controller-plant interconnection: a controller ($$K$$), a delay block ($$T$$) and an uncertainty block ($$\\Delta$$).\]
+
+\[1\] These distinctions are reminiscent of Marr's levels in neuroscience. Marr separated the computational, algorithmic, and implementational levels of analysis, which in control-theoretic language would be the input-output, realization, and implementation, respectively. To the reader familiar with Marr's levels, this work can be understood as creating a foundation by which to constrain the implementational level with the computational level and vice versa; the algorithmic (realization) level is sometimes a necessary technical intermediate.
+
+\[2\] The reader may wonder here if we have gone beyond technical mathematical claims into a realm of epistemological claims. I agree that we have, but in this we are no different than any use of mathematical tools from statistics, differential equation modeling, or machine learning in science or engineering. These tools are compatible with everything described here.
 
 ## Convex set descriptions
 
