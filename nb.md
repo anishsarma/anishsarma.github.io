@@ -166,9 +166,9 @@ Control theorists describe interconnected systems using a diagrammatic language 
 
 In general, a block in a control diagram describes a *transfer function*, which represents a system $$S$$. The transfer function $$G$$ between an input and an output is an operation on $$u$$, a vector-valued signal through time, that produces $$y$$, a vector-valued signal through time.
 
-<figure style='text-align:center'> <img src="lang/simpletxfxn.png" alt="A transfer function from u to y." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;">
+<figure style='text-align:center'> <img src="lang/simpletxfxn.png" alt="A transfer function from u to y." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;"> </figure>
 
-Figure 1: A transfer function from \\( u \\) to \\( y \\).</figcaption>
+Figure 1: A transfer function from \\( u \\) to \\( y \\).
 
 We can write this mathematically as:
 
