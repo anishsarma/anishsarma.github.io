@@ -202,7 +202,7 @@ Four special types of blocks merit particular attention. One is a *controller*. 
 
 <figure style='text-align:center'> <img src="lang/delayanddelta.png" alt="Special blocks in a controller-plant interconnection: a controller (K), a delay block (T) and an uncertainty block (Δ)." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;"> </figure>
 
-Figure 2: Special blocks in a controller-plant interconnection: a controller \\( K \\), a delay block  \\( T \\) and an uncertainty block  \\( \\Delta \\).
+Figure 2: Special blocks in a controller-plant interconnection: a controller \\( K \\), a delay block  \\( T \\), and an uncertainty block  \\( \\Delta \\).
 
 A diagrammatic style that includes uncertainty and delays, spanning input-output and implementation, is a central concern of my recent work, both technically and conceptually. Diagrammatic descriptions are more than cartoons; they are arguments, associated with particular mathematical structures.
 
