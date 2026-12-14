@@ -169,10 +169,10 @@ In general, a block in a control diagram describes a *transfer function*, which 
 \[Figure 1: A transfer function from to  $$u$$ to  $$y$$.\]
 
 We can write this mathematically as:
-
+<center>
 $$y=G(u)$$  
 Equation 1
-
+</center>
 Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past.
 
 Because $$G$$ at a given instant can depend on past values of both $$u$$ and $$y$$, we often describe the *internal states* of the system $$S$$ as a dynamical system with a differential equation with respect to time $$t$$. We write $$\\dot{x} = \\frac{dx}{dt}$$.
