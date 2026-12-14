@@ -1,15 +1,16 @@
 ---
 layout: default
-title: Research notes
+title: "Research notes"
 ---
+
 * TOC
 {:toc}
 
 # On this page
 
-This page collects notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
+This page collects informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
 
-*Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
+*Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
 
 Mostly accurate, subject to revision.
 
@@ -33,7 +34,7 @@ There are also weaker forms of implementability that are interesting in their ow
 
 The key difference between riding a bike with and without using the handlebars is *feedback*: the continuous process of sensing, deciding, and acting. Feedback is a central topic in control theory.
 
-The canonical feedback control problem in the late twentieth century was spaceflight. The space shuttle, on re-entry into the atmosphere, would reach speeds in the thousands of miles per hour and temperatures in the thousands of degrees. If the shuttle lost orientation, it would quickly be torn apart. Yet it was buffeted by complex turbulences, too unpredictable for human piloting to handle. Instead, onboard computers took in data from electronic sensors and converted the data from these sensors into actions to stabilize the re-entry trajectory. The algorithms that transformed these kinds of sensed data to actions are the subject of the robust control problem. Another way of understanding these algorithms is as functions that take an unknown signal through time with large variation, like turbulence, and transform it into a known signal through time with small variation, like (by design) the re-entry trajectory.
+The canonical feedback control problem in the late twentieth century was spaceflight. The space shuttle, on re-entry into the atmosphere, would reach speeds in the thousands of miles per hour and temperatures in the thousands of degrees. If the shuttle lost orientation, it would quickly be torn apart. Yet it was buffeted by complex turbulence, too unpredictable for human piloting to handle. Instead, onboard computers took in data from electronic sensors and converted the data from these sensors into actions to stabilize the re-entry trajectory. The algorithms that transformed these kinds of sensed data to actions are the subject of the robust control problem. Another way of understanding these algorithms is as functions that take an unknown signal through time with large variation, like turbulence, and transform it into a known signal through time with small variation, like (by design) the re-entry trajectory.
 
 Even in the late twentieth century, control theorists were aware that this loop of sensing, deciding, and acting was not specific to spaceflight: sensing, deciding, and acting to maintain a trajectory is a description of natural movement as well. Maintaining small variation in some key signal through time, despite large variation in the unknowns, is a description of homeostasis.
 
@@ -161,7 +162,13 @@ The theoretical work in total identifies and addresses a conceptual and technica
 
 ## The language of control theory
 
-Available [here](https://anishsarma.github.io/lang/) pending code refactoring.
+Available [here](https://anishsarma.github.io/lang/) while this tab is under construction.
+
+Test:
+
+Control theorists describe interconnected systems using a diagrammatic language of blocks and arrows. While control-theoretic block diagrams are rarely ambiguous within the established conventions of the field, they encompass subtleties that might differ from cosmetically similar diagrammatic languages used in other fields. This is a brief introduction to the diagrammatic language of control theory, emphasizing **blocks**, **implementation**, **uncertainty**, and **delay**.
+
+In general, a block in a control diagram describes a *transfer function*. The transfer function $$G$$ between an input and an output is an operation on $$x$$, a vector-valued signal through time, that produces $$y$$, a vector-valued signal through time.
 
 ## Convex set descriptions
 
