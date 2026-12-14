@@ -168,18 +168,18 @@ In general, a block in a control diagram describes a *transfer function*, which 
 
 \[Figure 1: A transfer function from to  $$u$$ to  $$y$$.\]
 
-We can write this mathematically as:
-<center>
+We can write this mathematically as: <center>
+
 $$y=G(u)$$  
-Equation 1
-</center>
+Equation 1</center>
+
 Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past.
 
-Because $$G$$ at a given instant can depend on past values of both $$u$$ and $$y$$, we often describe the *internal states* of the system $$S$$ as a dynamical system with a differential equation with respect to time $$t$$. We write $$\\dot{x} = \\frac{dx}{dt}$$.
+However, if you only know $$u$$ Because $$G$$ at a given instant can depend on past values of both $$u$$ and $$y$$, we often describe the *internal states* of the system $$S$$ as a dynamical system with a differential equation with respect to time $$t$$. We write $$\\dot{x} = \\frac{dx}{dt}$$. <center>
 
 $$\\dot{x} = f(x,t) + g(x,t)u$$  
 $$y=h(x)$$  
-Equations 2 and 3
+Equations 2 and 3</center>
 
 We have now assigned to the simple block in Figure 1 two meanings, expressed as Equation 1 and Equations 2 and 3. These meanings are compatible, but not equivalent. Equation 1 expresses the *input-output* behavior of the system, while Equations 2 and 3 give us one *realization* of the input-output behavior. A given realization corresponds to exactly one input-output, but a given input-output can have infinitely many realizations. We make a further distinction between realization and *implementation*, which is the distinction between a differential equation model of a system and a description of the actual physical system that the differential equation model describes \[1\].
 
