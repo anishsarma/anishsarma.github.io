@@ -6,6 +6,7 @@ title: "Research notes"
 * TOC
 {:toc}
 
+
 <script>
 window.MathJax = {
   tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
@@ -29,6 +30,7 @@ window.MathJax = {
 This page collects informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
 
 *Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
+
 <!-- toc -->
 
 - [Control theory and the life sciences](#control-theory-and-the-life-sciences)
@@ -37,7 +39,7 @@ This page collects informal notes on research in multiscale modeling, learning, 
     - [The problem of complex system failure](#the-problem-of-complex-system-failure)
     - [Projects past and future, briefly](#projects-past-and-future-briefly)
 - [Proliferation paper](#proliferation-paper)
-- [Multicellular Control](#multicellular-control)
+- [Multicellular control](#multicellular-control)
     - [Abstract](#abstract)
     - [Goals of this thesis](#goals-of-this-thesis)
     - [The language of control theory](#the-language-of-control-theory)
@@ -48,6 +50,7 @@ This page collects informal notes on research in multiscale modeling, learning, 
     - [Conclusion](#conclusion)
 
 <!-- /toc -->
+
 # Control theory and the life sciences {#control-theory-and-the-life-sciences}
 
 Control theory is the mathematical study of systems that respond to uncertain and dynamic environments. In engineering, control theory is used to design decision systems in applications like aerospace, electronics, industrial-scale chemical synthesis, and learning-driven technologies like robotics and autonomous vehicles. In the life sciences (biology, medicine, ecology), control theory encompasses a set of emerging techniques for experiments, inferences, and interfaces with natural or extant control systems. Control systems in the life sciences include biochemical processes in a single cell; immune, nervous, and developmental processes in an organism; clinical decision-making processes and treatment protocols; medical devices like pacemakers and ventilators; and stable ecosystems, arguably including the Earth system.
@@ -160,7 +163,7 @@ This kind of two-level thinking about model structure is fundamental to control 
 
 We relied on a mix of theory, experience, and careful testing, which is roughly the state of the art of this kind of biological modeling. There are mathematical cases where we can (by hand or by computer) efficiently and provably determine whether a given structure is robust. If correct and applicable, these determinations are as constraining as, say, an understanding of gravity in determining whether or not a bird can fly. The set of all possible systems might take until the end of the universe to search, but the set of systems that can be implemented in reality might be searchable in an afternoon. So the work of theory is to define the set of systems we should search. Because the true set of tissue-homeostatic systems is so complex, there is much more work to be done here.
 
-# Multicellular Control {#multicellular-control}
+# Multicellular control {#multicellular-control}
 
 The text below was adapted from my Caltech thesis. Archival text [here](https://thesis.caltech.edu/14967/).
 
@@ -207,13 +210,13 @@ Figure 1: An operator mapping $$u$$ to $$y$$.
 We can write this mathematically as:
 
 $$y=G(u)$$  
-Equation 1
+   Equation 1
 
 Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To model the ways in which the past persists in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write $$\dot{x}=\frac{dx}{dt}$$.
 
 $$\dot{x}= f(x,t) + g(x,t)u$$  
-	$$y=h(x)$$  
-	Equations 2 and 3
+   $$y=h(x)$$  
+   Equations 2 and 3
 
 We have now assigned to the simple block in Figure 1 two meanings, expressed as Equation 1 and Equations 2 and 3. These meanings are compatible, but not equivalent. Equation 1 expresses the *input-output* behavior of the system, while Equations 2 and 3 give us one *realization* of the input-output behavior. A given realization corresponds to exactly one input-output, but a given input-output can have infinitely many realizations. We make a further distinction between realization and *implementation*, which is the distinction between a differential equation model of a system and a description of the actual physical system that the differential equation model describes \[1\].
 
