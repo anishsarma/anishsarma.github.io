@@ -70,7 +70,7 @@ Narrowing the scope of the problem expands our scope of treatment approaches bey
 
 ## Projects past and future, briefly
 
-This essay is a living document meant to clarify what control theory means today, in my own work and in the work of the vibrant community that the topic still attracts. For now, this essay is non-technical, though I may incorporate more technical elements in later revisions. A basic technical introduction to implementability in control theory can be found [here](https://anishsarma.github.io/lang/index.html).
+This essay is a living document meant to clarify what control theory means today, in my own work and in the work of the vibrant community that the topic still attracts. For now, this essay is non-technical, though I may incorporate more technical elements in later revisions. A basic technical introduction to implementability in control theory can be found [here](https://anishsarma.github.io/nb.html#the-language-of-control-theory).
 
 The ideas in this essay have developed through experiences extending and applying control theory in the life sciences. Because of the way published research articles work – the experimental results reviewed and read by experimentalists, the theoretical results reviewed and read by theorists, math models inspired by theorems published separately from theorems that don’t perfectly describe them – many of the key ideas have lived in the interstices. My hope is always that the published research stands on its own. Here, I will briefly outline how that work follows from the preceding.
 
@@ -160,8 +160,6 @@ The theoretical work in total identifies and addresses a conceptual and technica
 
 ## The language of control theory
 
-Available [here](https://anishsarma.github.io/lang/) while this tab is under construction.
-
 Control theorists describe interconnected systems using a diagrammatic language of blocks and arrows. While control-theoretic block diagrams are rarely ambiguous within the established conventions of the field, they encompass subtleties that might differ from cosmetically similar diagrammatic languages used in other fields. This is a brief introduction to the diagrammatic language of control theory, emphasizing **blocks**, **implementation**, **uncertainty**, and **delay**.
 
 In general, a block in a control diagram describes an *operator*, which represents a system $$S$$. The operator $$G$$ between an input and an output is an operation on $$u$$, a vector-valued signal through time, that produces $$y$$, a vector-valued signal through time.
@@ -182,10 +180,9 @@ Equation 1
 Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To model the ways in which the past lives on in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write \\(\\dot{x}=\\frac{dx}{dt}\\).
 
 <center>  
-\(\frac{dx}{dt}= f(x,t) + g(x,t)u\)  
-$$y=h(x)$$  
-Equations 2 and 3
-
+\\(\\frac{dx}{dt}= f(x,t) + g(x,t)u\\)  
+\\(y=h(x)\\)  
+Equations 2 and 3  
 </center>
 
 We have now assigned to the simple block in Figure 1 two meanings, expressed as Equation 1 and Equations 2 and 3. These meanings are compatible, but not equivalent. Equation 1 expresses the *input-output* behavior of the system, while Equations 2 and 3 give us one *realization* of the input-output behavior. A given realization corresponds to exactly one input-output, but a given input-output can have infinitely many realizations. We make a further distinction between realization and *implementation*, which is the distinction between a differential equation model of a system and a description of the actual physical system that the differential equation model describes \[1\].
