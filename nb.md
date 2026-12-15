@@ -164,11 +164,11 @@ Available [here](https://anishsarma.github.io/lang/) while this tab is under con
 
 Control theorists describe interconnected systems using a diagrammatic language of blocks and arrows. While control-theoretic block diagrams are rarely ambiguous within the established conventions of the field, they encompass subtleties that might differ from cosmetically similar diagrammatic languages used in other fields. This is a brief introduction to the diagrammatic language of control theory, emphasizing **blocks**, **implementation**, **uncertainty**, and **delay**.
 
-In general, a block in a control diagram describes a *transfer function*, which represents a system $$S$$. The transfer function $$G$$ between an input and an output is an operation on $$u$$, a vector-valued signal through time, that produces $$y$$, a vector-valued signal through time.
+In general, a block in a control diagram describes an *operator*, which represents a system $$S$$. The operator $$G$$ between an input and an output is an operation on $$u$$, a vector-valued signal through time, that produces $$y$$, a vector-valued signal through time.
 
-<figure style='text-align:center'> <img src="lang/simpletxfxn.png" alt="A transfer function from u to y." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;"> </figure>
+<figure style='text-align:center'> <img src="lang/simpletxfxn.png" alt="An operator mapping u to y." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;"> </figure>
 
-Figure 1: A transfer function from \\( u \\) to \\( y \\).
+Figure 1: An operator mapping \\( u \\) to \\( y \\).
 
 We can write this mathematically as:
 
@@ -179,12 +179,10 @@ Equation 1
 
 </center>
 
-Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To describe the ways in which the past lives on in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write \\(\\dot{x}=\\frac{dx}{dt}\\).
+Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To model the ways in which the past lives on in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write \\(\\dot{x}=\\frac{dx}{dt}\\).
 
-<center>
-
-$$\\dot{x} = f(x,t) + g(x,t)u$$  
-\\ \\frac{dx}{dt}= f(x,t) + g(x,t)u\\  
+<center>  
+\\( \\frac{dx}{dt}= f(x,t) + g(x,t)u\\)  
 $$y=h(x)$$  
 Equations 2 and 3
 
@@ -196,7 +194,7 @@ For example, the elementary mathematical operation of addition in Equations 2 an
 
 Input-output descriptions are a framework for organizing facts that we already know and highlighting facts that we do not know; they are not models or hypotheses in the typical scientific sense, nor designs in the typical engineering sense. However, in the particular capacity to characterize *all possible* models, hypotheses, and designs that result from given assumptions and data, input-output descriptions far exceed implementational descriptions, and facilitate the (intuitive or systematic) generation of testable implementational descriptions. It is often useful to characterize one part of a larger system in implementational detail while subsuming other parts of the system into input-output relationships.
 
-Four special types of blocks merit particular attention. One is a *controller*. Controllers are transfer functions, with at least one corresponding implementation, that are designed by the scientist or engineer to test a hypothesis or achieve an engineering goal. Controllers are contrasted with *plants*, blocks that represent extant transfer functions in the natural or technological world. The distinction between controller and plant, between what is designed and what is extant, is somewhat arbitrary, depending on the question being asked. A third special type of block that can be interconnected with other blocks is a *delay* block. While these look the same as any other block, they simply pass a signal forward untransformed after a time delay. Lastly, a special type of block that can be interconnected with other blocks is an *uncertainty* block. Rather than representing specific transfer functions, uncertainty blocks represent *bounded sets* of functions; a block diagram with an uncertainty block in it (often expressed as a $$\\Delta$$) should be understood to represent several possible functions, rather than just one. This uncertainty-based approach is important when we want to understand whether a model of a system is any good: if our decisions or conclusions about the system are narrowly dependent on the particular parametric assumptions of a single model, we call the model (or system) *fragile*. If our decisions or conclusions do not depend on particular parametric assumptions, we call the model (or system) *robust*. In general, even systems that are robust to some assumptions are fragile to others.
+Four special types of blocks merit particular attention. One is a *controller*. Controllers are operators, with at least one corresponding implementation, that are designed by the scientist or engineer to test a hypothesis or achieve an engineering goal. Controllers are contrasted with *plants*, blocks that represent extant systems in the natural or technological world. The distinction between controller and plant, between what is designed and what is extant, is somewhat arbitrary, depending on the question being asked. A third special type of block that can be interconnected with other blocks is a *delay* block. While these look the same as any other block, they simply pass a signal forward untransformed after a time delay. Lastly, a special type of block that can be interconnected with other blocks is an *uncertainty* block. Rather than representing specific operators, uncertainty blocks represent *bounded sets* of operators; a block diagram with an uncertainty block in it (often expressed as a \\(\\Delta \\) should be understood to represent several possible functions, rather than just one. This uncertainty-based approach is important when we want to understand whether a model of a system is any good: if our decisions or conclusions about the system are narrowly dependent on the particular parametric assumptions of a single model, we call the model (or system) *fragile*. If our decisions or conclusions do not depend on particular parametric assumptions, we call the model (or system) *robust*. In general, even systems that are robust to some assumptions are fragile to others.
 
 <figure style='text-align:center'> <img src="lang/delayanddelta.png" alt="Special blocks in a controller-plant interconnection: a controller (K), a delay block (T), and an uncertainty block (Δ)." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;"> </figure>
 
