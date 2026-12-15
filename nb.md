@@ -254,7 +254,7 @@ Animals move smoothly and reliably in unpredictable environments. Models of sens
 
 ## Immune tradeoffs in virulence and transmission {#immune-tradeoffs-in-virulence-and-transmission}
 
-The immune section of this thesis was completed as a preprint in the context of the coronavirus pandemic, so it has less relevance to the present-day reader. I hope to expand on this work in the future; I include the preprint for completeness.
+The immune section of this thesis was completed as a brief preprint in the context of the coronavirus pandemic, and may have less relevance to the present-day reader. I hope to expand on this work in the future. In the meantime, I include the preprint for completeness.
 
 [Available on Biorxiv, 2021](https://www.biorxiv.org/content/10.1101/2021.04.25.441372v1.full)
 
