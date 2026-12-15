@@ -6,6 +6,27 @@ title: "Research notes"
 * TOC
 {:toc}
 
+<!-- toc -->
+
+- [On this page](#on-this-page)
+- [Control theory and the life sciences](#control-theory-and-the-life-sciences)
+    - [Feedback, in space and life](#feedback-in-space-and-life)
+    - [Theory for basic science and translation](#theory-for-basic-science-and-translation)
+    - [The problem of complex system failure](#the-problem-of-complex-system-failure)
+    - [Projects past and future, briefly](#projects-past-and-future-briefly)
+- [Proliferation paper](#proliferation-paper)
+- [Multicellular Control](#multicellular-control)
+    - [Abstract](#abstract)
+    - [Goals of this thesis](#goals-of-this-thesis)
+    - [The language of control theory](#the-language-of-control-theory)
+    - [Convex set descriptions](#convex-set-descriptions)
+    - [Internal feedback](#internal-feedback)
+    - [Immune tradeoffs in virulence and transmission](#immune-tradeoffs-in-virulence-and-transmission)
+    - [Proliferation to suppress neoplasia](#proliferation-to-suppress-neoplasia)
+    - [Conclusion](#conclusion)
+
+<!-- /toc -->
+
 <script>
 window.MathJax = {
   tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
@@ -24,13 +45,13 @@ window.MathJax = {
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 
-# On this page
+# On this page {#on-this-page}
 
 This page collects informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
 
 *Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
 
-# Control theory and the life sciences
+# Control theory and the life sciences {#control-theory-and-the-life-sciences}
 
 Control theory is the mathematical study of systems that respond to uncertain and dynamic environments. In engineering, control theory is used to design decision systems in applications like aerospace, electronics, industrial-scale chemical synthesis, and learning-driven technologies like robotics and autonomous vehicles. In the life sciences (biology, medicine, ecology), control theory encompasses a set of emerging techniques for experiments, inferences, and interfaces with natural or extant control systems. Control systems in the life sciences include biochemical processes in a single cell; immune, nervous, and developmental processes in an organism; clinical decision-making processes and treatment protocols; medical devices like pacemakers and ventilators; and stable ecosystems, arguably including the Earth system.
 
@@ -46,7 +67,7 @@ This is not just about simplification. The problem with the no-handlebars model 
 
 There are also weaker forms of implementability that are interesting in their own right. We might find that a system is not implementable under resource constraints, or that there are tradeoffs between two favorable properties but no implementable system exists that achieves both, or that the system is implementable, but seems unlikely to be competitive with other implementable systems. These weaker statements require more interpretation but can still be used for both design and discovery.
 
-## Feedback, in space and life
+## Feedback, in space and life {#feedback-in-space-and-life}
 
 The key difference between riding a bike with and without using the handlebars is *feedback*: the continuous process of sensing, deciding, and acting. Feedback is a central topic in control theory.
 
@@ -54,7 +75,7 @@ The canonical feedback control problem in the late twentieth century was spacefl
 
 Even in the late twentieth century, control theorists were aware that this loop of sensing, deciding, and acting was not specific to spaceflight: sensing, deciding, and acting to maintain a trajectory is a description of natural movement as well. Maintaining small variation in some key signal through time, despite large variation in the unknowns, is a description of homeostasis.
 
-## Theory for basic science and translation
+## Theory for basic science and translation {#theory-for-basic-science-and-translation}
 
 Let’s take an applied problem, like, “What kinds of interventions would reduce rates of cancer in adults with a smoking history?” This leads naturally to several basic science questions. “Why do some people with a smoking history get cancer while others don’t?” leads to “What kinds of processes make people vulnerable to cancer, and how do they vary across people?” leads to “What kinds of mechanisms protect organisms from cancer, and how do they vary across individuals and species?
 
@@ -70,7 +91,7 @@ When we encounter some of the expected difficulties translating the basic to the
 
 Characterization of systems that can or can’t exist is essential for ruling out hypotheses; it is also, less obviously, an accelerating step in experimental design and engineering design. The boundary between the feasible system and the infeasible system is the boundary between one kind of system behavior and another, the boundary where experiments are most interesting. The successful characterization helps you target new tools at the lab bench to modulate your system more dramatically, reveal new behaviors, respond to new contexts. The same tools that allow you to design new experiments at the bench allow you to design new interventions. In this way, when the clinician asks, “What works?” and the experimentalist asks, “How does it work?” and the theorist asks, “What might work?” – they are all asking the same question within a well-structured framework.
 
-## The problem of complex system failure
+## The problem of complex system failure {#the-problem-of-complex-system-failure}
 
 Often when we say a system is complex, we are not really naming a property of the system so much as the absence of its complement, simplicity. We might also, implicitly, be naming any of several properties familiar to the control theorist: robustness, instability, autocatalysis, self-replication, spatial localization, decentralization, multiple scales, multiple agents, multiple feedback loops, lossy communication, mutation, evolution, learning, adaptation, and so on. Complexity may be more than the absence of simplicity, but a universal notion of complexity would include many properties and exceptions, while the absence of simplicity can result from adding any single property.
 
@@ -86,7 +107,7 @@ At first glance, this list is too sprawling to have much in common. Yet there ar
 
 Narrowing the scope of the problem expands our scope of treatment approaches beyond what pathways we target (though this is still a key question!) to include when, where, and in what combinations we target those pathways. In order to be successful, these new approaches should lead to specific treatments that target specific pathways. Fortunately, there are commonalities in specifics as well. I think it is reasonable to describe the complex diseases I’ve listed above in three overlapping categories: immune dysfunction, tissue-homeostatic disorders, and multicellular coordination disorders. These are provisional categories – the boundaries between immune and tissue-homeostatic function are porous, and there are roles for immune and tissue-homeostatic function in epilepsy and psychiatric disorders. It seems likely to me that over time, we will have better names for these things.
 
-## Projects past and future, briefly
+## Projects past and future, briefly {#projects-past-and-future-briefly}
 
 This essay is a living document meant to clarify what control theory means today, in my own work and in the work of the vibrant community that the topic still attracts. For now, this essay is non-technical, though I may incorporate more technical elements in later revisions. A basic technical introduction to implementability in control theory can be found [here](https://anishsarma.github.io/nb.html#the-language-of-control-theory)i.
 
@@ -114,7 +135,7 @@ In addition to the theoretical aspects of experimental design, the particulars o
 
 We observe clinical challenges that look too complex for us to model and understand with the math we have. We expand what we know about implementable systems. We use the new mathematical tools to describe general principles in simple systems, to test these principles experimentally, to bound the explosion of complexity and variation that we expect across evolution. We use the new tools to design more robust and higher-performing interventions and test these interventions in optimized and adaptive clinical trials. Sometimes the experiments might guide us back to math. Other times the clinical trials might guide us back to experiments. While the math gives us a map to follow, there are many surprises ahead.
 
-# Proliferation paper
+# Proliferation paper {#proliferation-paper}
 
 A [paper](https://www.pnas.org/doi/10.1073/pnas.2605763123) from me, Lea Goentoro, and John Doyle published in *Proceedings of the National Academy of the Sciences* in 2026. The paper is titled 'Proliferation as a natural strategy to suppress neoplasia.' It’s about *cancer resistance* strategies in jellyfish and math models that could apply in people. On the way to these results, we borrowed and built on the developmental-immune biology concept of *tissue homeostasis* and the control theory concept of *robustness*.
 
@@ -142,17 +163,17 @@ This kind of two-level thinking about model structure is fundamental to control 
 
 We relied on a mix of theory, experience, and careful testing, which is roughly the state of the art of this kind of biological modeling. There are mathematical cases where we can (by hand or by computer) efficiently and provably determine whether a given structure is robust. If correct and applicable, these determinations are as constraining as, say, an understanding of gravity in determining whether or not a bird can fly. The set of all possible systems might take until the end of the universe to search, but the set of systems that can be implemented in reality might be searchable in an afternoon. So the work of theory is to define the set of systems we should search. Because the true set of tissue-homeostatic systems is so complex, there is much more work to be done here.
 
-# Multicellular Control
+# Multicellular Control {#multicellular-control}
 
 The text below was adapted from my Caltech thesis. Archival text [here](https://thesis.caltech.edu/14967/).
 
-## Abstract
+## Abstract {#abstract}
 
 Robust control theory was developed in the late twentieth century as a mathematical framework to enable the principled incorporation of uncertainty into engineering design in applications like aerospace. However, engineered technologies that interface with living systems in applications like medicine and ecology must accommodate uncertainties and unmodeled dynamics far beyond what robust control theory has historically achieved. This collection of work develops a robust control foundation for overcoming large-scale uncertainty and designing interfaces with living systems, through formal theory and three case studies: neural control of movement, immune control of viruses, and homeostatic control of neoplasia in the moon jellyfish.
 
 These three systems, along with many others, have two key properties that enable new approaches to the uncertainty intrinsic to their study: they are themselves control systems, and they are multicellular systems. These properties motivate new work in control theory, blending recent results in localized and distributed control with older results from robust and modern control. The resulting theory framework answers domain-specific questions, guides the design of new experiments and technologies, and enables a conceptual synthesis. By leveraging the fact that these are multicellular control systems, we are able to make progress in theory, basic science, and engineering.
 
-## Goals of this thesis
+## Goals of this thesis {#goals-of-this-thesis}
 
 This thesis distills work in control theory under several guises: applied mathematics, electrical engineering, biomedical engineering, neuroscience, immunology, and developmental biology \[1\]. It includes theory, experiment, and engineering. This breadth of domains and techniques serves two goals, which happily coincide.
 
@@ -176,7 +197,7 @@ The theoretical work in total identifies and addresses a conceptual and technica
 
 \[3\]  Scientists often reason implicitly from control-like diagrams and structures that miss key details; updating the diagrammatic style by updating the math the diagrams represent is a major goal of this work.
 
-## The language of control theory
+## The language of control theory {#the-language-of-control-theory}
 
 Control theorists describe interconnected systems using a diagrammatic language of blocks and arrows. While control-theoretic block diagrams are rarely ambiguous within the established conventions of the field, they encompass subtleties that might differ from cosmetically similar diagrammatic languages used in other fields. This is a brief introduction to the diagrammatic language of control theory, emphasizing **blocks**, **implementation**, **uncertainty**, and **delay**.
 
@@ -188,20 +209,14 @@ Figure 1: An operator mapping $$u$$ to $$y$$.
 
 We can write this mathematically as:
 
-<!-- <center> -->
-
 $$y=G(u)$$  
 Equation 1
 
-<!-- </center> -->
+Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To model the ways in which the past persists in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write $$\dot{x}=\frac{dx}{dt}$$.
 
-Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To model the ways in which the past lives on in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write $$\dot{x}=\frac{dx}{dt}$$.
-
-<!-- <center>   -->
 $$\frac{dx}{dt}= f(x,t) + g(x,t)u$$  
-$$y=h(x)$$  
-Equations 2 and 3  
-<!-- </center> -->
+	$$y=h(x)$$  
+	Equations 2 and 3
 
 We have now assigned to the simple block in Figure 1 two meanings, expressed as Equation 1 and Equations 2 and 3. These meanings are compatible, but not equivalent. Equation 1 expresses the *input-output* behavior of the system, while Equations 2 and 3 give us one *realization* of the input-output behavior. A given realization corresponds to exactly one input-output, but a given input-output can have infinitely many realizations. We make a further distinction between realization and *implementation*, which is the distinction between a differential equation model of a system and a description of the actual physical system that the differential equation model describes \[1\].
 
@@ -209,7 +224,7 @@ For example, the elementary mathematical operation of addition in Equations 2 an
 
 Input-output descriptions are a framework for organizing facts that we already know and highlighting facts that we do not know; they are not models or hypotheses in the typical scientific sense, nor designs in the typical engineering sense. However, in the particular capacity to characterize *all possible* models, hypotheses, and designs that result from given assumptions and data, input-output descriptions far exceed implementational descriptions, and facilitate the (intuitive or systematic) generation of testable implementational descriptions. It is often useful to characterize one part of a larger system in implementational detail while subsuming other parts of the system into input-output relationships.
 
-Four special types of blocks merit particular attention. One is a *controller*. Controllers are operators, with at least one corresponding implementation, that are designed by the scientist or engineer to test a hypothesis or achieve an engineering goal. Controllers are contrasted with *plants*, blocks that represent extant systems in the natural or technological world. The distinction between controller and plant, between what is designed and what is extant, is somewhat arbitrary, depending on the question being asked. A third special type of block that can be interconnected with other blocks is a *delay* block. While these look the same as any other block, they simply pass a signal forward untransformed after a time delay. Lastly, a special type of block that can be interconnected with other blocks is an *uncertainty* block. Rather than representing specific operators, uncertainty blocks represent *bounded sets* of operators; a block diagram with an uncertainty block in it (often expressed as a $$\Delta$$) should be understood to represent several possible functions, rather than just one. This uncertainty-based approach is important when we want to understand whether a model of a system is any good: if our decisions or conclusions about the system are narrowly dependent on the particular parametric assumptions of a single model, we call the model (or system) *fragile*. If our decisions or conclusions do not depend on particular parametric assumptions, we call the model (or system) *robust*. In general, even systems that are robust to some assumptions are fragile to others.
+Four special types of blocks merit particular attention. One is a *controller*. Controllers are operators, with at least one corresponding implementation, that are designed by the scientist or engineer to test a hypothesis or achieve an engineering goal. Controllers are contrasted with *plants*, blocks that represent extant systems in the natural or technological world. The distinction between controller and plant, between what is designed and what is extant, is somewhat arbitrary, depending on the question being asked. A third special type of block that can be interconnected with other blocks is a *delay* block. While these look the same as any other block, they simply pass a signal forward untransformed after a time delay. Lastly, a special type of block that can be interconnected with other blocks is an *uncertainty* block. Rather than representing specific operators, uncertainty blocks represent *bounded sets* of operators; a block diagram with an uncertainty block in it (often expressed as a $$\Delta$$ should be understood to represent several possible functions, rather than just one. This uncertainty-based approach is important when we want to understand whether a model of a system is any good: if our decisions or conclusions about the system are narrowly dependent on the particular parametric assumptions of a single model, we call the model (or system) *fragile*. If our decisions or conclusions do not depend on particular parametric assumptions, we call the model (or system) *robust*. In general, even systems that are robust to some assumptions are fragile to others.
 
 <figure style='text-align:center'> <img src="lang/delayanddelta.png" alt="Special blocks in a controller-plant interconnection: a controller (K), a delay block (T), and an uncertainty block (Δ)." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;"> </figure>
 
@@ -217,39 +232,39 @@ Figure 2: Special blocks in a controller-plant interconnection: a controller $$K
 
 A diagrammatic style that includes uncertainty and delays, spanning input-output and implementation, is a central concern of my recent work, both technically and conceptually. Diagrammatic descriptions are more than cartoons; they are arguments, associated with particular mathematical structures.
 
-We are interested in two kinds of problems: *discovery* problems, where we want to understand how a variable is controlled by extant biological control systems that generate actions $$u$$ in response to perturbations $$w$$, and *design* problems, where we want to control the variable ourselves by providing actions $$u$$ in response to perturbations $$w$$. We may know $$f$$ and $$g$$ exactly, or we may know that $$f$$ and $$g$$ belong to some uncertainty set. There are several *good systems theorems*, including some developed in this thesis, that provide exact characterization of the set of systems Φ (for which corresponding implementations provably exist) that can generate *either* the observed behavior *or* the desired behavior.
+We are interested in two kinds of problems: *discovery* problems, where we want to understand how a variable is controlled by extant biological control systems that generate actions $$u$$ in response to perturbations $$w$$, and *design* problems, where we want to control the variable ourselves by providing actions $$u$$ in response to perturbations $$w$$. We may know $$f$$ and $$g$$ exactly, or we may know that $$f$$ and $$g$$ belong to some uncertainty set. There are several *good systems theorems*, including some developed in this thesis, that provide exact characterization of the set of systems $$S$$ (for which corresponding implementations exist) that can generate *either* the observed behavior *or* the desired behavior.
 
-Such results are at the heart of control theory. The precise statement of the theorems is somewhat less important than the way they are used: while this thesis is not the first work to connect design and discovery in this way, we develop a framework that makes this connection actionable in facing the major uncertainties that arise in multicellular systems.
+Such results are at the heart of control theory. The precise statement of the theorems is somewhat less important than the way they are used: while this thesis is not the first work to connect design and discovery in this way, we develop a framework that makes this connection actionable in facing the major uncertainties that arise in multicellular systems and other living systems.
 
 \[1\] These distinctions are reminiscent of Marr's levels in neuroscience. Marr separated the computational, algorithmic, and implementational levels of analysis, which in control-theoretic language would be the input-output, realization, and implementation, respectively. To the reader familiar with Marr's levels, this work can be understood as creating a foundation by which to constrain the implementational level with the computational level and vice versa; the algorithmic (realization) level is sometimes a necessary technical intermediate.
 
 \[2\] The reader may wonder here if we have gone beyond technical claims into a realm of epistemological claims. I agree that we have, but in this we are no different than any use of mathematical tools from statistics, differential equation modeling, or machine learning in science or engineering. These tools are compatible with everything described here.
 
-## Convex set descriptions
+## Convex set descriptions {#convex-set-descriptions}
 
 We develop convex parameterizations for ℒ1-robust controllers in the System Level Synthesis (SLS) framework, allowing us to find robust decentralized controllers that preserve design constraints on sparsity, locality, and delay. The parameterizations have interpretable relationships with the set of nominally stabilizing SLS controllers. We show that the state feedback robust performance SLS problem can be posed exactly and end-to-end as a linear program applicable to large-scale distributed control. We generalize these results to unstructured uncertainties in the output feedback setting, providing new decentralized robust performance guarantees in this setting.
 
 [Available in IEEE CDC, 2022](https://ieeexplore.ieee.org/abstract/document/9993137)
 
-## Internal feedback
+## Internal feedback {#internal-feedback}
 
 Animals move smoothly and reliably in unpredictable environments. Models of sensorimotor control, drawing on control theory, have assumed that sensory information from the environment leads to actions, which then act back on the environment, creating a single, unidirectional perception–action loop. However, the sensorimotor loop contains internal delays in sensory and motor pathways, which can lead to unstable control. We show here that these delays can be compensated by internal feedback signals that flow backward, from motor toward sensory areas. This internal feedback is ubiquitous in neural sensorimotor systems, and we show how internal feedback compensates internal delays. This is accomplished by filtering out self-generated and other predictable changes so that unpredicted, actionable information can be rapidly transmitted toward action by the fastest components, effectively compressing the sensory input to more efficiently use feedforward pathways: Tracts of fast, giant neurons necessarily convey less accurate signals than tracts with many smaller neurons, but they are crucial for fast and accurate behavior. We use a mathematically tractable control model to show that internal feedback has an indispensable role in achieving state estimation, localization of function (how different parts of the cortex control different parts of the body), and attention, all of which are crucial for effective sensorimotor control. This control model can explain anatomical, physiological, and behavioral observations, including motor signals in the visual cortex, heterogeneous kinetics of sensory receptors, and the presence of giant cells in the cortex of humans as well as internal feedback patterns and unexplained heterogeneity in neural systems.
 
 [Available in](https://www.pnas.org/doi/10.1073/pnas.2300445120) [*PNAS*](https://www.pnas.org/doi/10.1073/pnas.2300445120)[, 2023](https://www.pnas.org/doi/10.1073/pnas.2300445120)
 
-## Immune tradeoffs in virulence and transmission
+## Immune tradeoffs in virulence and transmission {#immune-tradeoffs-in-virulence-and-transmission}
 
 The immune section of this thesis was completed as a preprint in the context of the coronavirus pandemic, so it has less relevance to the present-day reader. I hope to expand on this work in the future; I include the preprint for completeness.
 
 [Available on Biorxiv, 2021](https://www.biorxiv.org/content/10.1101/2021.04.25.441372v1.full)
 
-## Proliferation to suppress neoplasia
+## Proliferation to suppress neoplasia {#proliferation-to-suppress-neoplasia}
 
 Cell proliferation is necessary to maintain tissue homeostasis, but proliferation carries with it a risk of cancer. To understand how some organisms suppress cancer while maintaining homeostasis, we developed a dynamical model of cell populations. The model identifies two regimes. In one regime, as expected, proliferation drives accumulation of neoplastic cells. In another regime, unexpectedly, increasing proliferation suppresses accumulation of neoplastic cells. In this regime, as more cells proliferate, more cells also die as a consequence of homeostatic feedback. As long as neoplastic cells are targeted preferentially, the high flux effectively acts as a proofreader. High-flux proofreading works even when the system lacks a highly specific detector of neoplastic cells. As a first experimental test, we examined the jellyfish. Neoplasms are rarely observed in cnidarians, yet simply inhibiting proliferation promotes neoplasms. The quantitative framework developed here offers experimentally testable predictions to assess high-flux proofreading in other systems.
 
 [Available in](https://www.pnas.org/doi/abs/10.1073/pnas.2605763123) [*PNAS*](https://www.pnas.org/doi/abs/10.1073/pnas.2605763123)[, 2026](https://www.pnas.org/doi/abs/10.1073/pnas.2605763123)
 
-## Conclusion
+## Conclusion {#conclusion}
 
 Now that we have considered both theory and case studies, I will conclude with some informal observations.
 
