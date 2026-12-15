@@ -6,26 +6,6 @@ title: "Research notes"
 * TOC
 {:toc}
 
-<!-- toc -->
-
-- [On this page](#on-this-page)
-- [Control theory and the life sciences](#control-theory-and-the-life-sciences)
-    - [Feedback, in space and life](#feedback-in-space-and-life)
-    - [Theory for basic science and translation](#theory-for-basic-science-and-translation)
-    - [The problem of complex system failure](#the-problem-of-complex-system-failure)
-    - [Projects past and future, briefly](#projects-past-and-future-briefly)
-- [Proliferation paper](#proliferation-paper)
-- [Multicellular Control](#multicellular-control)
-    - [Abstract](#abstract)
-    - [Goals of this thesis](#goals-of-this-thesis)
-    - [The language of control theory](#the-language-of-control-theory)
-    - [Convex set descriptions](#convex-set-descriptions)
-    - [Internal feedback](#internal-feedback)
-    - [Immune tradeoffs in virulence and transmission](#immune-tradeoffs-in-virulence-and-transmission)
-    - [Proliferation to suppress neoplasia](#proliferation-to-suppress-neoplasia)
-    - [Conclusion](#conclusion)
-
-<!-- /toc -->
 
 <script>
 window.MathJax = {
@@ -51,7 +31,26 @@ window.MathJax = {
 This page collects informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
 
 *Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
+<!-- toc -->
 
+- [On this page](#on-this-page)
+- [Control theory and the life sciences](#control-theory-and-the-life-sciences)
+    - [Feedback, in space and life](#feedback-in-space-and-life)
+    - [Theory for basic science and translation](#theory-for-basic-science-and-translation)
+    - [The problem of complex system failure](#the-problem-of-complex-system-failure)
+    - [Projects past and future, briefly](#projects-past-and-future-briefly)
+- [Proliferation paper](#proliferation-paper)
+- [Multicellular Control](#multicellular-control)
+    - [Abstract](#abstract)
+    - [Goals of this thesis](#goals-of-this-thesis)
+    - [The language of control theory](#the-language-of-control-theory)
+    - [Convex set descriptions](#convex-set-descriptions)
+    - [Internal feedback](#internal-feedback)
+    - [Immune tradeoffs in virulence and transmission](#immune-tradeoffs-in-virulence-and-transmission)
+    - [Proliferation to suppress neoplasia](#proliferation-to-suppress-neoplasia)
+    - [Conclusion](#conclusion)
+
+<!-- /toc -->
 # Control theory and the life sciences {#control-theory-and-the-life-sciences}
 
 Control theory is the mathematical study of systems that respond to uncertain and dynamic environments. In engineering, control theory is used to design decision systems in applications like aerospace, electronics, industrial-scale chemical synthesis, and learning-driven technologies like robotics and autonomous vehicles. In the life sciences (biology, medicine, ecology), control theory encompasses a set of emerging techniques for experiments, inferences, and interfaces with natural or extant control systems. Control systems in the life sciences include biochemical processes in a single cell; immune, nervous, and developmental processes in an organism; clinical decision-making processes and treatment protocols; medical devices like pacemakers and ventilators; and stable ecosystems, arguably including the Earth system.
