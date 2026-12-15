@@ -6,27 +6,6 @@ title: "Research notes"
 * TOC
 {:toc}
 
-<!-- toc -->
-
-- [On this page](#on-this-page)
-- [Control theory and the life sciences](#control-theory-and-the-life-sciences)
-    - [Feedback, in space and life](#feedback-in-space-and-life)
-    - [Theory for basic science and translation](#theory-for-basic-science-and-translation)
-    - [The problem of complex system failure](#the-problem-of-complex-system-failure)
-    - [Projects past and future, briefly](#projects-past-and-future-briefly)
-- [Proliferation paper](#proliferation-paper)
-- [Multicellular Control](#multicellular-control)
-    - [Abstract](#abstract)
-    - [Goals of this thesis](#goals-of-this-thesis)
-    - [The language of control theory](#the-language-of-control-theory)
-    - [Convex set descriptions](#convex-set-descriptions)
-    - [Internal feedback](#internal-feedback)
-    - [Immune tradeoffs in virulence and transmission](#immune-tradeoffs-in-virulence-and-transmission)
-    - [Proliferation to suppress neoplasia](#proliferation-to-suppress-neoplasia)
-    - [Conclusion](#conclusion)
-
-<!-- /toc -->
-
 <script>
 window.MathJax = {
   tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
@@ -50,6 +29,26 @@ window.MathJax = {
 This page collects informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
 
 *Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
+
+<!-- toc -->
+
+- [Control theory and the life sciences](#control-theory-and-the-life-sciences)
+    - [Feedback, in space and life](#feedback-in-space-and-life)
+    - [Theory for basic science and translation](#theory-for-basic-science-and-translation)
+    - [The problem of complex system failure](#the-problem-of-complex-system-failure)
+    - [Projects past and future, briefly](#projects-past-and-future-briefly)
+- [Proliferation paper](#proliferation-paper)
+- [Multicellular Control](#multicellular-control)
+    - [Abstract](#abstract)
+    - [Goals of this thesis](#goals-of-this-thesis)
+    - [The language of control theory](#the-language-of-control-theory)
+    - [Convex set descriptions](#convex-set-descriptions)
+    - [Internal feedback](#internal-feedback)
+    - [Immune tradeoffs in virulence and transmission](#immune-tradeoffs-in-virulence-and-transmission)
+    - [Proliferation to suppress neoplasia](#proliferation-to-suppress-neoplasia)
+    - [Conclusion](#conclusion)
+
+<!-- /toc -->
 
 # Control theory and the life sciences {#control-theory-and-the-life-sciences}
 
