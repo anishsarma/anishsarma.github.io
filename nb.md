@@ -6,8 +6,30 @@ title: "Research notes"
 * TOC
 {:toc}
 
+<!-- toc -->
+
+- [On this page](#on-this-page)
+- [Control theory and the life sciences](#control-theory-and-the-life-sciences)
+    - [Feedback, in space and life](#feedback-in-space-and-life)
+    - [Theory for basic science and translation](#theory-for-basic-science-and-translation)
+    - [The problem of complex system failure](#the-problem-of-complex-system-failure)
+    - [Projects past and future, briefly](#projects-past-and-future-briefly)
+- [Proliferation paper](#proliferation-paper)
+- [Multicellular Control](#multicellular-control)
+    - [Abstract](#abstract)
+    - [Goals of this thesis](#goals-of-this-thesis)
+    - [The language of control theory](#the-language-of-control-theory)
+    - [Convex set descriptions](#convex-set-descriptions)
+    - [Internal feedback](#internal-feedback)
+    - [Immune tradeoffs in virulence and transmission](#immune-tradeoffs-in-virulence-and-transmission)
+    - [Proliferation to suppress neoplasia](#proliferation-to-suppress-neoplasia)
+    - [Conclusion](#conclusion)
+
+<!-- /toc -->
+
 <script>
 window.MathJax = {
+  chtml: { displayAlign: 'left', displayIndent: '2em' },
   tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
   startup: {
     pageReady: function () {
@@ -29,26 +51,6 @@ window.MathJax = {
 This page collects informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
 
 *Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
-
-<!-- toc -->
-
-- [Control theory and the life sciences](#control-theory-and-the-life-sciences)
-    - [Feedback, in space and life](#feedback-in-space-and-life)
-    - [Theory for basic science and translation](#theory-for-basic-science-and-translation)
-    - [The problem of complex system failure](#the-problem-of-complex-system-failure)
-    - [Projects past and future, briefly](#projects-past-and-future-briefly)
-- [Proliferation paper](#proliferation-paper)
-- [Multicellular Control](#multicellular-control)
-    - [Abstract](#abstract)
-    - [Goals of this thesis](#goals-of-this-thesis)
-    - [The language of control theory](#the-language-of-control-theory)
-    - [Convex set descriptions](#convex-set-descriptions)
-    - [Internal feedback](#internal-feedback)
-    - [Immune tradeoffs in virulence and transmission](#immune-tradeoffs-in-virulence-and-transmission)
-    - [Proliferation to suppress neoplasia](#proliferation-to-suppress-neoplasia)
-    - [Conclusion](#conclusion)
-
-<!-- /toc -->
 
 # Control theory and the life sciences {#control-theory-and-the-life-sciences}
 
@@ -208,16 +210,14 @@ Figure 1: An operator mapping $$u$$ to $$y$$.
 
 We can write this mathematically as:
 
-```
-$$y=G(u)$$
+$$y=G(u)$$  
 Equation 1
-```
 
 Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To model the ways in which the past persists in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write $$\dot{x}=\frac{dx}{dt}$$.
 
-`\(\dot{x}= f(x,t) + g(x,t)u\)  
-	\(y=h(x)\)  
-	Equations 2 and 3`
+$$\dot{x}= f(x,t) + g(x,t)u$$  
+	$$y=h(x)$$  
+	Equations 2 and 3
 
 We have now assigned to the simple block in Figure 1 two meanings, expressed as Equation 1 and Equations 2 and 3. These meanings are compatible, but not equivalent. Equation 1 expresses the *input-output* behavior of the system, while Equations 2 and 3 give us one *realization* of the input-output behavior. A given realization corresponds to exactly one input-output, but a given input-output can have infinitely many realizations. We make a further distinction between realization and *implementation*, which is the distinction between a differential equation model of a system and a description of the actual physical system that the differential equation model describes \[1\].
 
