@@ -126,7 +126,7 @@ We relied on a mix of theory, experience, and careful testing, which is roughly 
 
 # Multicellular Control
 
-The text below was adapted from my Caltech thesis. Archival text [here](https://thesis.caltech.edu/14967/).
+The text below was adapted from my Caltech thesis. Those chapters that are now associated with published (and therefore updated) papers are replaced with links to those papers. Archival text [here](https://thesis.caltech.edu/14967/).
 
 ## Abstract
 
