@@ -179,9 +179,7 @@ Equation 1
 
 </center>
 
-Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past.
-
-However, if you only know $$u(t)$$ for a given time $$t$$,  Because $$G$$ at a given instant can depend on past values of both $$u$$ and $$y$$, we often describe the *internal states* of the system $$S$$ as a dynamical system with a differential equation with respect to time $$t$$. We write \\(\\dot{x}=\\frac{dx}{dt}\\).
+Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To describe the ways in which the past lives on in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write \\(\\dot{x}=\\frac{dx}{dt}\\).
 
 <center>
 
@@ -200,15 +198,15 @@ Input-output descriptions are a framework for organizing facts that we already k
 
 Four special types of blocks merit particular attention. One is a *controller*. Controllers are transfer functions, with at least one corresponding implementation, that are designed by the scientist or engineer to test a hypothesis or achieve an engineering goal. Controllers are contrasted with *plants*, blocks that represent extant transfer functions in the natural or technological world. The distinction between controller and plant, between what is designed and what is extant, is somewhat arbitrary, depending on the question being asked. A third special type of block that can be interconnected with other blocks is a *delay* block. While these look the same as any other block, they simply pass a signal forward untransformed after a time delay. Lastly, a special type of block that can be interconnected with other blocks is an *uncertainty* block. Rather than representing specific transfer functions, uncertainty blocks represent *bounded sets* of functions; a block diagram with an uncertainty block in it (often expressed as a $$\\Delta$$) should be understood to represent several possible functions, rather than just one. This uncertainty-based approach is important when we want to understand whether a model of a system is any good: if our decisions or conclusions about the system are narrowly dependent on the particular parametric assumptions of a single model, we call the model (or system) *fragile*. If our decisions or conclusions do not depend on particular parametric assumptions, we call the model (or system) *robust*. In general, even systems that are robust to some assumptions are fragile to others.
 
-<figure style='text-align:center'> <img src="lang/delayanddelta.png" alt="Special blocks in a controller-plant interconnection: a controller (K), a delay block (T) and an uncertainty block (Δ)." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;"> </figure>
+<figure style='text-align:center'> <img src="lang/delayanddelta.png" alt="Special blocks in a controller-plant interconnection: a controller (K), a delay block (T), and an uncertainty block (Δ)." style="max-width:95%;max-height:400px;display: block; margin-left: auto; margin-right: auto;"> </figure>
 
-Figure 2: Special blocks in a controller-plant interconnection: a controller \\( K \\), a delay block  \\( T \\), and an uncertainty block  \\( \\Delta \\).
+Figure 2: Special blocks in a controller-plant interconnection: a controller \\( K \\), a delay block  \\( T \\) and an uncertainty block  \\( \\Delta \\).
 
 A diagrammatic style that includes uncertainty and delays, spanning input-output and implementation, is a central concern of my recent work, both technically and conceptually. Diagrammatic descriptions are more than cartoons; they are arguments, associated with particular mathematical structures.
 
 \[1\] These distinctions are reminiscent of Marr's levels in neuroscience. Marr separated the computational, algorithmic, and implementational levels of analysis, which in control-theoretic language would be the input-output, realization, and implementation, respectively. To the reader familiar with Marr's levels, this work can be understood as creating a foundation by which to constrain the implementational level with the computational level and vice versa; the algorithmic (realization) level is sometimes a necessary technical intermediate.
 
-\[2\] The reader may wonder here if we have gone beyond technical mathematical claims into a realm of epistemological claims. I agree that we have, but in this we are no different than any use of mathematical tools from statistics, differential equation modeling, or machine learning in science or engineering. These tools are compatible with everything described here.
+\[2\] The reader may wonder here if we have gone beyond technical claims into a realm of epistemological claims. I agree that we have, but in this we are no different than any use of mathematical tools from statistics, differential equation modeling, or machine learning in science or engineering. These tools are compatible with everything described here.
 
 ## Convex set descriptions
 
