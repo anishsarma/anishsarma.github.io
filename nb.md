@@ -181,9 +181,9 @@ Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given 
 
 <center>  
 \(\frac{dx}{dt}= f(x,t) + g(x,t)u\)  
-
+<br>
 \(y=h(x)\)  
-
+<br>
 Equations 2 and 3  
 </center>
 
