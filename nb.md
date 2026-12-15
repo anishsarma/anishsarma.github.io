@@ -180,8 +180,8 @@ Equation 1
 Typically, unless otherwise noted, $$G$$ is *causal*, meaning that at any given time, the present value of $$y$$ depends only on past values of $$u$$ and $$y$$; the future does not affect the past. However, if you only know $$u(t)$$ for a given time $$t$$, you may not know enough to compute $$y$$; the past does affect the present. To model the ways in which the past lives on in the present of the system $$S$$, we often describe the *internal states* of the system using differential equations with respect to time $$t$$. We write \\(\\dot{x}=\\frac{dx}{dt}\\).
 
 <center>  
-\\(\\frac{dx}{dt}= f(x,t) + g(x,t)u\\)  
-\\(y=h(x)\\)  
+\(\frac{dx}{dt}= f(x,t) + g(x,t)u\)  
+\(y=h(x)\)  
 Equations 2 and 3  
 </center>
 
@@ -198,6 +198,10 @@ Four special types of blocks merit particular attention. One is a *controller*. 
 Figure 2: Special blocks in a controller-plant interconnection: a controller \\( K \\), a delay block  \\( T \\) and an uncertainty block  \\( \\Delta \\).
 
 A diagrammatic style that includes uncertainty and delays, spanning input-output and implementation, is a central concern of my recent work, both technically and conceptually. Diagrammatic descriptions are more than cartoons; they are arguments, associated with particular mathematical structures.
+
+We are interested in two kinds of problems: *discovery* problems, where we want to understand how a variable is controlled by extant biological control systems that generate actions $$u$$ in response to perturbations $$w$$, and *design* problems, where we want to control the variable ourselves by providing actions $$u$$ in response to perturbations $$w$$. We may know $$f$$ and $$g$$ exactly, or we may know that $$f$$ and $$g$$ belong to some uncertainty set. There are several *good systems theorems*, including some below, that provide exact characterization of the set of systems Φ (for which corresponding implementations provably exist) that can generate *either* the observed behavior *or* the desired behavior.
+
+Such results are at the heart of control theory. The precise statement of the theorems is somewhat less important than the way they are used: while this thesis is not the first work to connect design and discovery in this way, we develop a framework that makes this connection actionable in facing the major uncertainties that arise in multicellular systems.
 
 \[1\] These distinctions are reminiscent of Marr's levels in neuroscience. Marr separated the computational, algorithmic, and implementational levels of analysis, which in control-theoretic language would be the input-output, realization, and implementation, respectively. To the reader familiar with Marr's levels, this work can be understood as creating a foundation by which to constrain the implementational level with the computational level and vice versa; the algorithmic (realization) level is sometimes a necessary technical intermediate.
 
