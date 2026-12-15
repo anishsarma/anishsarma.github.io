@@ -31,7 +31,6 @@ This page collects informal notes on research in multiscale modeling, learning, 
 *Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
 <!-- toc -->
 
-- [On this page](#on-this-page)
 - [Control theory and the life sciences](#control-theory-and-the-life-sciences)
     - [Feedback, in space and life](#feedback-in-space-and-life)
     - [Theory for basic science and translation](#theory-for-basic-science-and-translation)
