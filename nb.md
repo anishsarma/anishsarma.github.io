@@ -6,25 +6,6 @@ title: "Research notes"
 * TOC
 {:toc}
 
-
-<script>
-window.MathJax = {
-  tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
-  startup: {
-    pageReady: function () {
-      document.querySelectorAll('script[type^="math/tex"]').forEach(function (s) {
-        var d = /mode=display/.test(s.type);
-        var el = document.createElement(d ? 'div' : 'span');
-        el.textContent = (d ? '\\[' : '\\(') + s.textContent + (d ? '\\]' : '\\)');
-        s.parentNode.replaceChild(el, s);
-      });
-      return MathJax.startup.defaultPageReady();
-    }
-  }
-};
-</script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-
 # On this page {#on-this-page}
 
 Informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
