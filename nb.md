@@ -25,7 +25,7 @@ Informal notes on research in multiscale modeling, learning, and control, with a
     - [Goals of this thesis](#goals-of-this-thesis)
     - [The language of control theory](#the-language-of-control-theory)
     - [Convex set descriptions](#convex-set-descriptions)
-    - [Internal feedback](#internal-feedback)
+    - [Internal feedback in sensorimotor control](#internal-feedback-in-sensorimotor-control)
     - [Immune tradeoffs in virulence and transmission](#immune-tradeoffs-in-virulence-and-transmission)
     - [Proliferation to suppress neoplasia](#proliferation-to-suppress-neoplasia)
     - [Conclusion](#conclusion)
@@ -227,7 +227,7 @@ We develop convex parameterizations for ℒ1-robust controllers in the System Le
 
 [Available in IEEE CDC, 2022](https://ieeexplore.ieee.org/abstract/document/9993137)
 
-## Internal feedback {#internal-feedback}
+## Internal feedback in sensorimotor control {#internal-feedback-in-sensorimotor-control}
 
 Animals move smoothly and reliably in unpredictable environments. Models of sensorimotor control, drawing on control theory, have assumed that sensory information from the environment leads to actions, which then act back on the environment, creating a single, unidirectional perception–action loop. However, the sensorimotor loop contains internal delays in sensory and motor pathways, which can lead to unstable control. We show here that these delays can be compensated by internal feedback signals that flow backward, from motor toward sensory areas. This internal feedback is ubiquitous in neural sensorimotor systems, and we show how internal feedback compensates internal delays. This is accomplished by filtering out self-generated and other predictable changes so that unpredicted, actionable information can be rapidly transmitted toward action by the fastest components, effectively compressing the sensory input to more efficiently use feedforward pathways: Tracts of fast, giant neurons necessarily convey less accurate signals than tracts with many smaller neurons, but they are crucial for fast and accurate behavior. We use a mathematically tractable control model to show that internal feedback has an indispensable role in achieving state estimation, localization of function (how different parts of the cortex control different parts of the body), and attention, all of which are crucial for effective sensorimotor control. This control model can explain anatomical, physiological, and behavioral observations, including motor signals in the visual cortex, heterogeneous kinetics of sensory receptors, and the presence of giant cells in the cortex of humans as well as internal feedback patterns and unexplained heterogeneity in neural systems.
 
