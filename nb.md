@@ -42,9 +42,9 @@ We can give this notion a precise mathematical definition when we want to work o
 
 To illustrate what makes a system implementable, let's consider a simple example of a system that is not implementable. Suppose you want to ride a bicycle across a very long, very narrow bridge. Is it possible to cross the bridge without using your handlebars?
 
-There is a theoretical answer to this question, which is: within some angle of error at launch, for a given length and width of bridge, you will successfully cross the bridge, and while this angle will tend smaller as the bridge becomes longer and narrower, a nonzero angle will always exist. But there is a better theoretical answer to this question, which is: no. You cannot cross the bridge. You must in fact use your handlebars.
+There is a theoretical answer to this question, which is: within some angle of error at launch, for a given length and width of bridge, you will successfully cross the bridge, and while this angle will tend smaller as the bridge becomes longer and narrower, a nonzero angle will always exist. But there is a better theoretical answer to this question, which is: no. 
 
-This is not just about simplification. The problem with the no-handlebars model is that it exists only in the mathematical universe, that a slight breeze will immediately render it useless, that it is fragile. Complex models are often even more fragile than simple models.
+The problem with the no-handlebars model is that it exists only in the mathematical universe, that a slight breeze will immediately render it useless, that it is fragile. And this is not a problem of simplification: complex models are often even more fragile than simple models.
 
 There are also weaker forms of implementability that are interesting in their own right. We might find that a system is not implementable under resource constraints, or that there are tradeoffs between two favorable properties but no implementable system exists that achieves both, or that the system is implementable, but seems unlikely to be competitive with other implementable systems. These weaker statements require more interpretation but can still be used for both design and discovery.
 
