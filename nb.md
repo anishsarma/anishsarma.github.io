@@ -8,7 +8,7 @@ title: "Research notes"
 
 # On this page {#on-this-page}
 
-Informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development.
+Informal notes on research in multiscale modeling, learning, and control, with applications in the life sciences and a particular interest in pediatric immune development. Mostly accurate. Subject to revision.
 
 *Multiscale:* Multiple spatial and temporal scales of interaction and description, as well as multiple loops, multiple layers, multiple rates, multiple modules, multiple (competing) objectives, multiple (diverse) components; implementation, decentralization, hierarchy, coordination, emergence, complexity, information structure, delay, uncertainty, robustness.
 
