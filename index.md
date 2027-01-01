@@ -13,7 +13,7 @@ Notes on ongoing research [here](https://anishsarma.github.io/nb.html).
 
 A few representative publications are provided [below](https://anishsarma.github.io/index.html#selected-publications), with a full list [here](https://anishsarma.github.io/publications.html) or at [Google Scholar](https://scholar.google.com/citations?user=A_3hMbEAAAAJ&hl=en).
 
-**New:** Our [moon jelly paper](https://anishsarma.github.io/nb.html#proliferation-paper-odds-and-ends) appears in [PNAS](https://www.pnas.org/doi/10.1073/pnas.2605763123)! Caltech general audience summary [here](https://www.caltech.edu/about/news/jellyfish-enable-surprising-new-findings-about-cancer).
+**New:** Our [moon jelly paper](https://anishsarma.github.io/nb.html#proliferation-paper) appears in [PNAS](https://www.pnas.org/doi/10.1073/pnas.2605763123)! Caltech general audience summary [here](https://www.caltech.edu/about/news/jellyfish-enable-surprising-new-findings-about-cancer).
 
 **Contact:** \[first name\] dot \[last name\] at \[hospital\] dot \[university\] dot edu.
 
